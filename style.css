@@ -1,0 +1,37 @@
+body {
+
+  background: black;
+
+  color: white;
+
+  font-family: serif;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+  margin: 0;
+
+}
+
+h1 {
+
+  font-size: 60px;
+
+  margin-bottom: 20px;
+
+}
+
+p {
+
+  font-size: 28px;
+
+  white-space: pre-line;
+
+}
